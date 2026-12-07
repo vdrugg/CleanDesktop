@@ -1,0 +1,10 @@
+*.exe
+*.pdb
+*.user
+*.suo
+*.zip
+bin/
+obj/
+.vs/
+Thumbs.db
+desktop.ini
